@@ -1,7 +1,7 @@
 ## Working
 
 ### TodoMVC
-CLI v0.0.37
+CLI v0.0.40
 
 - [Repo](https://github.com/WMeldon/ember-cli-todos)
 - [Screenshot](https://www.diigo.com/item/image/laul/b6d8?size=o)
